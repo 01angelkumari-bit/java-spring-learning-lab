@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>About Me</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f4f8;
+            text-align: center;
+            padding: 50px;
+        }
+
+        .card {
+            background: white;
+            width: 350px;
+            margin: auto;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            color: #2563eb;
+        }
+
+        p {
+            font-size: 18px;
+            margin: 18px 0;
+        }
+
+        span {
+            color: #333;
+            font-weight: bold;
+        }
+    </style>
+
+
+</head>
+
+<body>
+
+<div class="card">
+
+    <h1>About Me</h1>
+
+    <p>Name: <span th:text="${name}">Name</span></p>
+
+    <p>Age: <span th:text="${age}">Age</span></p>
+
+    <p>Date: <span th:text="${date}">Date</span></p>
+
+    <p>Current Time: <span th:text="${time}">Time</span></p>
+</div>
+
+</body>
+</html>

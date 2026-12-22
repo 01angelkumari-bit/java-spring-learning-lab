@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xmlns:context="http://www.springframework.org/schema/context"
+       xmlns:p="http://www.springframework.org/schema/p"
+       xmlns:util="http://www.springframework.org/schema/util"
+
+       xsi:schemaLocation="
+           http://www.springframework.org/schema/beans
+           https://www.springframework.org/schema/beans/spring-beans.xsd
+
+           http://www.springframework.org/schema/context
+           https://www.springframework.org/schema/context/spring-context.xsd
+
+           http://www.springframework.org/schema/util
+           https://www.springframework.org/schema/util/spring-util.xsd">
+    <util:list list-class="java.util.LinkedList" id="my_best_friend">
+        <value>Neha</value>
+        <value>Pratiksha</value>
+        <value>Ashmita</value>
+        <value>rukhsar</value>
+    </util:list>
+
+    <util:map map-class="java.util.HashMap" id="my_courses">
+        <entry key="java" value="8000"/>
+        <entry key="pyhon" value="7000"/>
+        <entry key="cpp" value="9000"/>
+        <entry key="embedded system" value="10000"/>
+    </util:map>
+
+    <bean class="stand_alone_collections.Person" name="p1">
+        <property name="friends" ref="my_best_friend"/>
+    </bean>
+    <bean class="stand_alone_collections.Person" name="c1">
+        <property name="course" ref="my_courses"/>
+    </bean>
+</beans>
