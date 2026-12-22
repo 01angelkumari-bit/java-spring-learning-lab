@@ -2,6 +2,36 @@
 
 A collection of hands-on Java, Spring Framework and Spring Boot exercises. Each folder contains its original example code and notes on the concepts demonstrated.
 
+## Study path
+
+1. Start with [Java foundations](docs/java-foundations.md) and the object-oriented examples.
+2. Explore [concurrent I/O](docs/java-concurrency.md) through the socket chat.
+3. Study [dependency injection](docs/spring-dependency-injection.md) and [AOP](docs/spring-aop-transactions.md).
+4. Compare [JDBC](docs/spring-jdbc.md) with [Hibernate and JPA](docs/persistence.md).
+5. Trace the [MVC lifecycle](docs/spring-mvc-lifecycle.md) and [Boot startup](docs/spring-boot-lifecycle.md).
+6. Follow the [REST API guide](docs/rest-apis.md), then practice [testing](docs/testing.md).
+
+## Reference library
+
+| Topic | Study guide |
+| --- | --- |
+| Java foundations | [Read the guide](docs/java-foundations.md) |
+| Spring dependency injection | [Read the guide](docs/spring-dependency-injection.md) |
+| Spring MVC request lifecycle | [Read the guide](docs/spring-mvc-lifecycle.md) |
+| JDBC, Hibernate and JPA | [Read the guide](docs/persistence.md) |
+| Spring Boot lifecycle | [Read the guide](docs/spring-boot-lifecycle.md) |
+| REST APIs | [Read the guide](docs/rest-apis.md) |
+| AOP and transactions | [Read the guide](docs/spring-aop-transactions.md) |
+| Testing | [Read the guide](docs/testing.md) |
+| Spring JDBC mapping | [Read the guide](docs/spring-jdbc.md) |
+| Java concurrent I/O | [Read the guide](docs/java-concurrency.md) |
+| Spring Data JPA queries | [Read the guide](docs/spring-data-queries.md) |
+| Spring bean configuration | [Read the guide](docs/spring-bean-configuration.md) |
+| Entity associations | [Read the guide](docs/hibernate-associations.md) |
+| MVC binding and templates | [Read the guide](docs/spring-mvc-binding.md) |
+
+Each project README includes a code walkthrough, key points, review questions, practice exercises and links to the relevant source files. The reference guides connect concepts across projects.
+
 ## Projects
 
 | Project | Focus |
